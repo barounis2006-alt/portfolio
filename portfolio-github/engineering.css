@@ -1,0 +1,35 @@
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:100px}
+:root{--bg:#f2efea;--ink:#1e1e1e;--or:#c4622d;--ch:#262626}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 "Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em}h1{font-size:clamp(2.6rem,7vw,5.2rem)}h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:.5em}
+.w{width:min(1180px,92%);margin:auto}section{padding:88px 0}
+.demo{background:var(--or);color:#fff;text-align:center;font-size:.85rem;padding:8px}
+.nav{position:sticky;top:0;z-index:9;background:var(--ch);color:#f2efea}.nav .w{display:flex;justify-content:space-between;align-items:center;height:66px}
+.logo{font-weight:700;letter-spacing:.12em;text-decoration:none;text-transform:uppercase;font-size:.95rem}.logo b{color:var(--or)}
+.nav-links{display:flex;gap:24px;align-items:center;list-style:none;padding:0;font-size:.92rem}.nav-links a{text-decoration:none}
+.btn{display:inline-block;padding:13px 26px;background:var(--or);color:#fff!important;text-decoration:none;border:2px solid var(--or);font:inherit;font-weight:600;cursor:pointer}
+.btn.o{background:none;border-color:#fff}.menu-btn{display:none;background:none;border:1px solid #666;color:#fff;padding:8px 12px}
+.hero{background:repeating-linear-gradient(90deg,#ffffff0d 0 1px,transparent 1px 64px),linear-gradient(120deg,#2b2b2b,#141414);color:#f2efea;padding:120px 0 100px;position:relative}
+.hero::after{content:"";position:absolute;right:6%;bottom:0;width:min(30%,260px);height:60%;background:linear-gradient(#c4622d,#8e3f17)}
+.hero p{max-width:540px;color:#cfcac2;margin:24px 0 32px}.cta{display:flex;gap:14px;flex-wrap:wrap}
+.tag{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--or)}
+.two{display:grid;grid-template-columns:1fr 1.4fr;gap:48px}.two p{color:#555;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2px;background:#444;border:2px solid #444}
+.cell{background:#2e2e2e;padding:30px}.cell span{color:var(--or);font-family:Georgia,serif}.cell p{color:#b9b4ab;font-size:.95rem;margin-top:8px}
+.dark{background:var(--ch);color:#f2efea}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.pc{border:2px solid var(--ink);background:#fff;text-align:left;font:inherit;cursor:pointer;padding:0;transition:transform .2s}.pc:hover{transform:translateY(-4px)}
+.pc .img{display:block;aspect-ratio:4/3;background:repeating-linear-gradient(0deg,#0001 0 1px,transparent 1px 28px),linear-gradient(135deg,#9a968f,#4d4b47)}
+.pc:nth-child(2) .img{background:linear-gradient(135deg,#c4622d,#5b2a12)}.pc:nth-child(3) .img{background:linear-gradient(135deg,#6f7a80,#2d3336)}
+.pc strong{display:block;padding:14px 16px 2px;font-family:Georgia,serif;font-size:1.2rem}.pc small{display:block;padding:0 16px 14px;color:#666}
+.detail{grid-column:1/-1;border-left:6px solid var(--or);background:#fff;padding:18px 22px;color:#444}
+form{display:grid;gap:14px;max-width:560px}label{display:grid;gap:4px;font-size:.92rem}
+input,select,textarea{font:inherit;padding:12px;border:2px solid #333;background:#fff}.msg{background:#fff;border-left:6px solid var(--or);padding:12px;font-size:.92rem}
+footer{background:#141414;color:#aaa;padding:30px 0;font-size:.9rem}footer a{color:#fff}
+.rv{opacity:0;transform:translateY(12px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media(max-width:760px){.menu-btn{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:var(--ch);flex-direction:column;padding:20px}.nav-links.open{display:flex}.two{grid-template-columns:1fr}.hero{padding:80px 0 120px}section{padding:56px 0}}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+.skip{position:absolute;left:12px;top:-60px;background:#fff;color:#000;padding:10px 16px;border-radius:8px;z-index:50}.skip:focus{top:12px}
+.menu-btn,.nav-links a,.btn{min-height:44px}
