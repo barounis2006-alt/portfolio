@@ -1,0 +1,26 @@
+/* Ouvertures cinématographiques des 3 packs de démonstration (une par pack). */
+html.pc-lock{overflow:hidden}
+.pc{position:fixed;inset:0;z-index:9999;cursor:pointer;color:var(--fg);font-family:var(--bf)}
+.pc div{pointer-events:none}
+.pc-title{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;gap:14px;z-index:5}
+.pc-title b{font:400 clamp(3rem,10vw,7.4rem)/1 var(--hf);letter-spacing:-.015em}
+.pc-title i{font:normal .78rem/1.4 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;letter-spacing:.3em;text-transform:uppercase;color:var(--ac)}
+.pc-l{display:inline-block}
+/* Pack Essentiel : un anneau d'or se dessine, puis le rideau d'ivoire se lève */
+.pc.k1 .pc-panel{position:absolute;inset:0;background:var(--bg);border-bottom:2px solid var(--ac)}
+.pc.k1 .pc-mark{position:relative;width:min(46vw,190px);aspect-ratio:1;display:grid;place-items:center}
+.pc.k1 .pc-mark svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.pc.k1 .pc-mark svg circle{fill:none;stroke:var(--ac);stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1}
+.pc.k1 .pc-mark span{font:400 clamp(2.4rem,9vw,3.6rem)/1 var(--hf);color:var(--fg)}
+.pc.k1 .pc-title b{font-size:clamp(2rem,6vw,3.6rem);margin-top:22px}
+/* Pack Professionnel : deux battants d'émeraude s'écartent le long d'un filet champagne */
+.pc.k2 .pc-half{position:absolute;top:0;bottom:0;width:50.2%;background:var(--bg)}
+.pc.k2 .pc-half.l{left:0;border-right:1px solid var(--line)}.pc.k2 .pc-half.r{right:0}
+.pc.k2 .pc-vline{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--ac);transform:scaleY(0);z-index:6}
+.pc.k2 .pc-frame{position:absolute;inset:6vh 5vw;border:1px solid var(--line);z-index:4;opacity:0}
+/* Pack Signature : carte-titre sur fond noir, puis l'iris s'ouvre sur la page */
+.pc.k3{background:#07060d;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,transparent var(--r,0%),#000 calc(var(--r,0%) + 1.5%));mask-image:radial-gradient(ellipse at 50% 50%,transparent var(--r,0%),#000 calc(var(--r,0%) + 1.5%))}
+.pc.k3 .pc-glow{position:absolute;left:50%;top:50%;width:70vmin;height:70vmin;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(195,181,255,.35),transparent 65%);opacity:0}
+.pc.k3 .pc-title b{color:#f1ecff}
+.pc.k3 .pc-line{position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,var(--ac),transparent);transform:scaleX(0);z-index:4}
+@media(prefers-reduced-motion:reduce){.pc{display:none}}

@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kotouf — Association culturelle, Houmet Souk (démonstration)</title>
+<meta name="description" content="Démonstration de site cinématique pour une association culturelle : portes qui s’ouvrent, zoom à travers une arche, défilement fluide.">
+<meta property="og:title" content="Démo · Association culturelle"><meta property="og:type" content="website">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="noindex"><meta name="theme-color" content="#12335f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="kotouf.css"><script defer src="gsap.min.js"></script><script defer src="ScrollTrigger.min.js"></script><script defer src="lenis.min.js"></script><script defer src="kotouf.js"></script></head>
+<body><a class="back" href="index.html#portfolio">← Retour au portfolio · démo</a>
+<div class="doors" id="doors" aria-hidden="true"><div class="door l"><div class="lbl">Ko</div></div><div class="door r"><div class="lbl">touf</div></div></div>
+<canvas id="petals" aria-hidden="true"></canvas>
+<a class="side mono" id="side" href="#rejoindre">Rejoindre Kotouf</a>
+
+<div class="stage" id="stage">
+<svg id="scene" viewBox="-260 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Les maisons blanches de Houmet Souk vues à travers une arche">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc7e4"/><stop offset=".55" stop-color="#f9e6c8"/><stop offset="1" stop-color="#f6d3a4"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f78b4"/><stop offset="1" stop-color="#a9d3e6"/></linearGradient>
+ <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf8" stop-opacity="0"/><stop offset="1" stop-color="#fffdf8" stop-opacity=".75"/></linearGradient>
+ <radialGradient id="sun"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></radialGradient>
+ <g id="c"><rect width="100" height="80" fill="#fffdf8"/><rect x="72" width="28" height="80" fill="#e6d8bd"/><path d="M36 80V52a14 14 0 0 1 28 0V80Z" fill="#1d4f91"/></g>
+ <g id="d"><use href="#c"/><path d="M14 0a36 36 0 0 1 72 0Z" fill="#fffdf8"/><path d="M62 -35a36 36 0 0 1 24 35H62Z" fill="#e6d8bd"/></g>
+ <g id="p"><path d="M0 0Q8-70 0-130" stroke="#6b4a2b" stroke-width="7" fill="none"/><g fill="#2f6b4f"><ellipse rx="46" ry="9" transform="translate(0,-130) rotate(-25)"/><ellipse rx="46" ry="9" transform="translate(0,-130) rotate(25)"/><ellipse rx="46" ry="9" transform="translate(0,-130) rotate(-70)"/><ellipse rx="46" ry="9" transform="translate(0,-130) rotate(70)"/></g></g>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1120" cy="330" r="190" fill="url(#sun)"/><circle cx="1120" cy="330" r="62" fill="#fff6dc"/>
+<g id="far"><rect y="520" width="1600" height="140" fill="url(#sea)"/>
+ <g transform="translate(300,545) scale(.5)"><use href="#c"/></g><g transform="translate(380,538) scale(.55)"><use href="#d" y="40"/></g><g transform="translate(560,548) scale(.45)"><use href="#c"/></g><g transform="translate(700,540) scale(.5)"><use href="#d" y="40"/></g><g transform="translate(900,546) scale(.5)"><use href="#c"/></g><g transform="translate(1030,538) scale(.55)"><use href="#d" y="40"/></g><g transform="translate(1220,548) scale(.45)"><use href="#c"/></g></g>
+<rect y="560" width="1600" height="140" fill="url(#mist)"/>
+<g id="mid"><rect y="640" width="1600" height="260" fill="#f1e2c4"/>
+ <g transform="translate(250,590) scale(1.1)"><use href="#d" y="40"/></g><g transform="translate(450,610) scale(.9)"><use href="#c"/></g><g transform="translate(980,600) scale(1)"><use href="#d" y="40"/></g><g transform="translate(1180,612) scale(.9)"><use href="#c"/></g>
+ <use href="#p" x="780" y="650"/><use href="#p" x="1380" y="660" transform="translate(0,0)"/></g>
+<rect y="640" width="1600" height="120" fill="url(#mist)" opacity=".6"/>
+<g id="near"><path d="M720 640L330 900H1270L880 640Z" fill="#ead6b2"/>
+ <g transform="translate(560,640) scale(1.6)"><use href="#c"/></g><g transform="translate(850,610) scale(1.7)"><use href="#d" y="40"/></g></g>
+<g id="arch"><path fill="#efe1c6" fill-rule="evenodd" d="M-1600 -1200H3200V2100H-1600Z M540 900V560A260 260 0 0 1 1060 560V900Z"/>
+ <path d="M540 900V560A260 260 0 0 1 1060 560V900" fill="none" stroke="#1d4f91" stroke-width="16"/>
+ <path d="M514 900V560A286 286 0 0 1 1086 560V900" fill="none" stroke="#fffdf8" stroke-width="10"/></g>
+</svg>
+<div class="hero-text"><p class="mono">Association culturelle · Houmet Souk, Djerba</p><h1>Lire,<br><em>ensemble.</em></h1><p>Kotouf fait vivre le livre et la lecture au cœur de Djerba.</p></div>
+<div class="enter" aria-hidden="true">Entrez.</div>
+<p class="scrollhint mono">Faire défiler ↓</p>
+<div class="veil" id="veil"></div>
+</div>
+
+<main>
+<section class="c title-c"><p class="mono eyebrow">Notre histoire</p><h2>Une association qui fait <em>germer</em> la lecture.</h2><p class="lead">Ateliers, rencontres et événements : Kotouf rassemble les habitants autour des livres, à Houmet Souk.</p></section>
+<section class="c" id="rendezvous"><p class="mono eyebrow">Au programme</p><h2>Quatre rendez-vous.</h2>
+ <div class="cards">
+  <article class="card"><span class="mono">01</span><h3>Activités</h3><p>Lecture, ateliers et échanges tout au long de l’année.</p></article>
+  <article class="card"><span class="mono">02</span><h3>Événements</h3><p>Rencontres, festival et programme à suivre.</p></article>
+  <article class="card"><span class="mono">03</span><h3>Galerie</h3><p>Les images de nos moments partagés.</p></article>
+  <article class="card"><span class="mono">04</span><h3>Actualités</h3><p>Toute la vie de l’association, au jour le jour.</p></article>
+ </div></section>
+<section class="c"><p class="mono eyebrow">Pourquoi nous rejoindre</p><h2>Trois raisons de franchir la porte.</h2>
+ <div class="reasons">
+  <div><span class="mono">01</span><h3>Transmettre</h3><p>Donner le goût des livres aux plus jeunes comme aux plus grands.</p></div>
+  <div><span class="mono">02</span><h3>Partager</h3><p>Se retrouver autour d’une même page, dans une même langue ou dans plusieurs.</p></div>
+  <div><span class="mono">03</span><h3>Agir</h3><p>Devenir bénévole ou soutenir l’association par un don.</p></div>
+ </div></section>
+<section class="join" id="rejoindre"><p class="mono">Rejoindre Kotouf</p><h2>La porte est <em>ouverte.</em></h2>
+ <div class="pills"><a class="pill f" href="#">Devenir bénévole</a><a class="pill" href="#">Faire un don</a><a class="pill" href="#">Voir le programme</a></div></section>
+</main>
+<footer class="mono"><span>Kotouf · Houmet Souk, Djerba</span><span>Association culturelle à but non lucratif</span></footer>
+</body></html>

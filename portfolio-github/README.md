@@ -16,3 +16,7 @@ Sites web sur mesure pour professionnels et associations. Basé en Tunisie, en f
 
 ## Contact
 WhatsApp : +216 58 270 919 · LinkedIn : https://www.linkedin.com/in/ahmed-barouni-917b13250
+
+
+## Démo Kotouf (association culturelle)
+`demo-kotouf.html` + `kotouf.css` + `kotouf.js` : site cinématique (portes qui s’ouvrent, zoom à travers une arche, pétales). Utilise les fichiers locaux gsap, ScrollTrigger et lenis. Lien depuis la section Portfolio de `index.html`.
