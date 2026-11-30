@@ -20,9 +20,11 @@ const els=".hero h1,.hero .tag,.hero p,.hero .cta,.portrait,.pv";
 gsap.killTweensOf(els);gsap.set(els,{opacity:0,y:30});
 const o=document.createElement("div");o.className="cine-intro";o.setAttribute("aria-hidden","true");
 o.innerHTML='<div class="cine-half cine-top"></div><div class="cine-half cine-bot"></div><div class="cine-line"></div><div class="cine-title"><b>Ahmed <span>Barouni</span></b><i>Créateur de sites web</i></div>';
-document.body.appendChild(o);document.documentElement.classList.add("cine-lock");
+document.body.appendChild(o);document.documentElement.classList.add("cine-lock");scrollTo(0,0);
+const blockScroll=e=>{e.preventDefault();e.stopImmediatePropagation()};
+addEventListener("wheel",blockScroll,{capture:true,passive:false});addEventListener("touchmove",blockScroll,{capture:true,passive:false});
 let shown=false;const show=()=>{if(shown)return;shown=true;gsap.to(els,{opacity:1,y:0,duration:1.2,stagger:.1,ease:"power3.out",overwrite:true})};
-const end=()=>{show();o.remove();document.documentElement.classList.remove("cine-lock")};
+const end=()=>{show();removeEventListener("wheel",blockScroll,{capture:true});removeEventListener("touchmove",blockScroll,{capture:true});o.remove();document.documentElement.classList.remove("cine-lock")};
 const tl=gsap.timeline({onComplete:end});
 tl.to(".cine-line",{scaleX:1,duration:.9,ease:"power3.inOut"})
  .from(".cine-title b",{opacity:0,y:20,filter:"blur(14px)",duration:.9,ease:"power3.out"},.25)
@@ -33,4 +35,5 @@ tl.to(".cine-line",{scaleX:1,duration:.9,ease:"power3.inOut"})
  .to(".cine-bot",{yPercent:100,duration:1.1,ease:"power4.inOut"},"<")
  .add(show,"<+=.35");
 o.addEventListener("click",()=>tl.progress(1));
+setTimeout(end,9000);
 })();

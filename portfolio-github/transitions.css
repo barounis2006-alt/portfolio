@@ -1,0 +1,7 @@
+/* Transition de page : un rideau bleu nuit à filet d'or se ferme, puis se relève sur la page suivante. */
+html.pt-arrive::before{content:"";position:fixed;inset:0;z-index:99998;background:#0a1a33;border-bottom:2px solid #d4af5a;pointer-events:none;animation:pt-fail .01s 6s forwards}
+html.pt-arrive.pt-go::before{transform:translateY(-102%);transition:transform .8s cubic-bezier(.7,0,.2,1)}
+.pt-curtain{position:fixed;inset:0;z-index:99998;background:#0a1a33;border-top:2px solid #d4af5a;transform:translateY(102%)}
+.pt-curtain.on{transform:translateY(0);transition:transform .55s cubic-bezier(.7,0,.2,1)}
+@keyframes pt-fail{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){html.pt-arrive::before,.pt-curtain{display:none}}
