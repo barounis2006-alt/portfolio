@@ -1,0 +1,5 @@
+/* Scène cinématographique au défilement (ajout : aucun contenu existant n'est modifié) */
+.scn{position:relative;height:100vh;overflow:hidden;z-index:1}
+section.scn.scn{background:radial-gradient(ellipse at 50% 50%,#12274a,#0a1a33 72%)}
+.scn svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scn .veil{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
